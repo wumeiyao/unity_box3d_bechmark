@@ -1,0 +1,85 @@
+{
+    "unityVersion": "2022.3.34f1",
+    "platform": "OSXEditor",
+    "createdAtUtc": "2026-07-04T10:16:26.5318140Z",
+    "scenario": {
+        "name": "BatchCubeSettle10000_R1",
+        "columnsX": 25,
+        "columnsZ": 20,
+        "layers": 20,
+        "warmupSteps": 0,
+        "measureSteps": 300,
+        "fixedStep": 0.01666666753590107,
+        "box3DSubSteps": 4,
+        "box3DWorkerCount": 1,
+        "gravity": {
+            "x": 0.0,
+            "y": -10.0,
+            "z": 0.0
+        },
+        "boxHalfExtents": {
+            "x": 0.5,
+            "y": 0.5,
+            "z": 0.5
+        },
+        "groundHalfExtents": {
+            "x": 500.0,
+            "y": 1.0,
+            "z": 500.0
+        },
+        "groundPosition": {
+            "x": 0.0,
+            "y": -1.0,
+            "z": 0.0
+        },
+        "spacing": 1.0499999523162842,
+        "initialHeightOffset": 4.0,
+        "density": 1.0,
+        "friction": 0.6000000238418579,
+        "restitution": 0.0
+    },
+    "runs": [
+        {
+            "backend": "Box3D",
+            "dynamicBodyCount": 10000,
+            "totalBodyCount": 10001,
+            "contactCount": 114619,
+            "awakeBodyCount": 10000,
+            "warmupSteps": 0,
+            "measureSteps": 300,
+            "totalMeasureMilliseconds": 2909.2241999999987,
+            "averageStepMilliseconds": 9.697413999999997,
+            "minStepMilliseconds": 2.8611,
+            "maxStepMilliseconds": 29.2079,
+            "p50StepMilliseconds": 9.1432,
+            "p95StepMilliseconds": 13.7053,
+            "p99StepMilliseconds": 16.3039,
+            "managedMemoryBytesBefore": 149688320,
+            "managedMemoryBytesAfter": 149692416,
+            "gcCollectionCountBefore": 10212,
+            "gcCollectionCountAfter": 10212,
+            "notes": "subSteps=4, workerCount=1, nativeBytes=60121688"
+        },
+        {
+            "backend": "Unity PhysX",
+            "dynamicBodyCount": 10000,
+            "totalBodyCount": 10001,
+            "contactCount": -1,
+            "awakeBodyCount": 9999,
+            "warmupSteps": 0,
+            "measureSteps": 300,
+            "totalMeasureMilliseconds": 2507.229999999999,
+            "averageStepMilliseconds": 8.357433333333331,
+            "minStepMilliseconds": 1.5573,
+            "maxStepMilliseconds": 23.5734,
+            "p50StepMilliseconds": 9.7774,
+            "p95StepMilliseconds": 11.9899,
+            "p99StepMilliseconds": 17.6849,
+            "managedMemoryBytesBefore": 149942272,
+            "managedMemoryBytesAfter": 149946368,
+            "gcCollectionCountBefore": 10218,
+            "gcCollectionCountAfter": 10218,
+            "notes": "local PhysicsScene, collider-only GameObjects"
+        }
+    ]
+}

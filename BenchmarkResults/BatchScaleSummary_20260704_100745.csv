@@ -1,0 +1,9 @@
+count,backend,avgMs,p50Ms,p95Ms,p99Ms,awake,contacts,outputBase
+500,Box3D,0.187162,0.196700,0.463500,0.646700,0,4946,/Users/wumeiyao/TestBox3D/BenchmarkResults/BatchCubeSettle500_20260704_100741
+500,Unity PhysX,0.341874,0.404600,0.453000,0.504500,498,-1,/Users/wumeiyao/TestBox3D/BenchmarkResults/BatchCubeSettle500_20260704_100741
+1000,Box3D,0.806771,0.798700,1.077300,1.379700,1000,10544,/Users/wumeiyao/TestBox3D/BenchmarkResults/BatchCubeSettle1000_20260704_100742
+1000,Unity PhysX,0.638178,0.778900,0.881600,0.943500,999,-1,/Users/wumeiyao/TestBox3D/BenchmarkResults/BatchCubeSettle1000_20260704_100742
+2000,Box3D,1.269810,1.187400,2.147300,3.105200,1135,21266,/Users/wumeiyao/TestBox3D/BenchmarkResults/BatchCubeSettle2000_20260704_100743
+2000,Unity PhysX,1.301126,1.537200,1.860500,2.184200,1980,-1,/Users/wumeiyao/TestBox3D/BenchmarkResults/BatchCubeSettle2000_20260704_100743
+5000,Box3D,4.366374,4.175000,6.108200,7.421900,5000,57212,/Users/wumeiyao/TestBox3D/BenchmarkResults/BatchCubeSettle5000_20260704_100745
+5000,Unity PhysX,3.977053,4.776400,5.799800,6.079000,4996,-1,/Users/wumeiyao/TestBox3D/BenchmarkResults/BatchCubeSettle5000_20260704_100745

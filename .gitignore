@@ -104,3 +104,12 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Project-local generated/native build outputs
+/Native/Build/
+/Builds/
+
+# Local agent/editor state
+/.agents/
+/.vscode/
+.DS_Store

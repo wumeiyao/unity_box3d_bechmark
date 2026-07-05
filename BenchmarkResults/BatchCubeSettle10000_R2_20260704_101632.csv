@@ -1,0 +1,3 @@
+backend,dynamicBodyCount,totalBodyCount,contactCount,awakeBodyCount,warmupSteps,measureSteps,totalMs,avgMs,minMs,maxMs,p50Ms,p95Ms,p99Ms,managedBefore,managedAfter,gcBefore,gcAfter,notes
+Box3D,10000,10001,114619,10000,0,300,2863.894600,9.546315,3.023000,32.604200,9.100400,13.202800,15.854500,149655552,149659648,10224,10224,"subSteps=4, workerCount=1, nativeBytes=60121688"
+Unity PhysX,10000,10001,-1,9999,0,300,2487.551500,8.291838,1.770600,20.700800,9.608000,12.547400,18.799500,149934080,149938176,10230,10230,"local PhysicsScene, collider-only GameObjects"
